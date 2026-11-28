@@ -9,7 +9,7 @@ import {
 import BrandLogo from "@/components/BrandLogo";
 import ThemeToggle from "@/components/ThemeToggle";
 import HeroDisciplineCard from "@/components/sections/HeroDisciplineCard";
-import HeroStippleEntrance from "@/components/ui/HeroStippleEntrance";
+import HeroBackgroundSequence from "@/components/ui/HeroBackgroundSequence";
 
 interface HeroSectionProps {
   onSelectDiscipline: (category: Exclude<WorkCategory, "All">) => void;
@@ -21,8 +21,8 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
       id="top"
       className="relative overflow-hidden rounded-[28px] bg-[#FAF8F5] px-6 py-7 text-[#10161C] shadow-[0_1px_3px_rgba(16,22,28,0.04)] transition-colors duration-200 dark:border dark:border-white/[0.07] dark:bg-[#11161F] dark:text-[#F4F6F9] dark:shadow-none sm:px-10 sm:py-10 lg:rounded-[36px] lg:px-14 lg:py-12"
     >
-      {/* Mercury-inspired one-shot stipple entrance backdrop */}
-      <HeroStippleEntrance />
+      {/* 4-part sequential hero background showcase */}
+      <HeroBackgroundSequence />
 
       {/* Top Bar inside Sheet 01 */}
       <header className="relative z-10 mb-10 flex items-center justify-between gap-4 sm:gap-6 lg:mb-12">
