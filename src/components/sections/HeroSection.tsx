@@ -94,10 +94,9 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
 
             {/* Lead Copy */}
             <p className="mt-5 max-w-[440px] text-[15px] leading-[1.65] text-[#6B7280] dark:text-[#9CA6B5]">
-              I’m Rolan Bacalla, a London-based UX/UI designer creating product
-              experiences across audio, tools, and digital platforms — with a
-              strong focus on usability, systems thinking, and polished
-              interaction design.
+              London-based UX/UI designer creating product experiences across
+              audio, tools, and digital platforms — with a strong focus on
+              usability, systems thinking, and polished interaction design.
             </p>
           </div>
         </div>
