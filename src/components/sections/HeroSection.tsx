@@ -7,10 +7,7 @@ import {
   heroDisciplines,
   type WorkCategory,
 } from "@/data/portfolio";
-import {
-  HERO_BACKGROUNDS,
-  type HeroBackgroundId,
-} from "@/lib/heroBackgrounds";
+import type { HeroBackgroundId } from "@/lib/heroBackgrounds";
 import BrandLogo from "@/components/BrandLogo";
 import ThemeToggle from "@/components/ThemeToggle";
 import HeroDisciplineCard from "@/components/sections/HeroDisciplineCard";
@@ -22,48 +19,30 @@ interface HeroSectionProps {
 }
 
 export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
-  const [bgState, setBgState] = useState({
-    index: 0,
-    cycleKey: 0,
-    isLocked: false,
+  const [bgState, setBgState] = useState<{
+    id: HeroBackgroundId;
+    selectionKey: number;
+  }>({
+    id: "particle",
+    selectionKey: 0,
   });
 
-  const handleAdvanceBackground = useCallback(() => {
-    setBgState((prev) => {
-      if (prev.isLocked) return prev;
-      const nextIndex = (prev.index + 1) % HERO_BACKGROUNDS.length;
-      return {
-        index: nextIndex,
-        cycleKey: nextIndex === 0 ? prev.cycleKey + 1 : prev.cycleKey,
-        isLocked: false,
-      };
-    });
-  }, []);
-
   const handleSelectBackground = useCallback((id: HeroBackgroundId) => {
-    const targetIndex = HERO_BACKGROUNDS.findIndex((item) => item.id === id);
-    if (targetIndex < 0) return;
-
     setBgState((prev) => ({
-      index: targetIndex,
-      cycleKey: targetIndex === 0 ? prev.cycleKey + 1 : prev.cycleKey,
-      isLocked: true,
+      id,
+      selectionKey: id === "particle" ? prev.selectionKey + 1 : prev.selectionKey,
     }));
   }, []);
-
-  const activeBackground = HERO_BACKGROUNDS[bgState.index];
 
   return (
     <section
       id="top"
       className="relative overflow-hidden rounded-[28px] bg-[#FAF8F5] px-6 py-7 text-[#10161C] shadow-[0_1px_3px_rgba(16,22,28,0.04)] transition-colors duration-200 dark:border dark:border-white/[0.07] dark:bg-[#11161F] dark:text-[#F4F6F9] dark:shadow-none sm:px-10 sm:py-10 lg:rounded-[36px] lg:px-14 lg:py-12"
     >
-      {/* 4-part sequential hero background showcase */}
+      {/* User-selectable hero background (defaults to Particle; changes only via dropdown) */}
       <HeroBackgroundSequence
-        activeIndex={bgState.index}
-        isLocked={bgState.isLocked}
-        cycleKey={bgState.cycleKey}
-        onAdvance={handleAdvanceBackground}
+        activeId={bgState.id}
+        selectionKey={bgState.selectionKey}
       />
 
       {/* Top Bar inside Sheet 01 */}
@@ -108,7 +87,7 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
           </a>
 
           <HeroBackgroundSelector
-            value={activeBackground.id}
+            value={bgState.id}
             onChange={handleSelectBackground}
           />
 
