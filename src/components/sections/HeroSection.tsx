@@ -1,31 +1,73 @@
 "use client";
 
+import { useCallback, useState } from "react";
 import { ArrowUpRight, Coffee } from "lucide-react";
 import {
   COFFEE_BREAK_URL,
   heroDisciplines,
   type WorkCategory,
 } from "@/data/portfolio";
+import {
+  HERO_BACKGROUNDS,
+  type HeroBackgroundId,
+} from "@/lib/heroBackgrounds";
 import BrandLogo from "@/components/BrandLogo";
 import ThemeToggle from "@/components/ThemeToggle";
 import HeroDisciplineCard from "@/components/sections/HeroDisciplineCard";
 import HeroBackgroundSequence from "@/components/ui/HeroBackgroundSequence";
+import HeroBackgroundSelector from "@/components/ui/HeroBackgroundSelector";
 
 interface HeroSectionProps {
   onSelectDiscipline: (category: Exclude<WorkCategory, "All">) => void;
 }
 
 export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
+  const [bgState, setBgState] = useState({
+    index: 0,
+    cycleKey: 0,
+    isLocked: false,
+  });
+
+  const handleAdvanceBackground = useCallback(() => {
+    setBgState((prev) => {
+      if (prev.isLocked) return prev;
+      const nextIndex = (prev.index + 1) % HERO_BACKGROUNDS.length;
+      return {
+        index: nextIndex,
+        cycleKey: nextIndex === 0 ? prev.cycleKey + 1 : prev.cycleKey,
+        isLocked: false,
+      };
+    });
+  }, []);
+
+  const handleSelectBackground = useCallback((id: HeroBackgroundId) => {
+    const targetIndex = HERO_BACKGROUNDS.findIndex((item) => item.id === id);
+    if (targetIndex < 0) return;
+
+    setBgState((prev) => ({
+      index: targetIndex,
+      cycleKey: targetIndex === 0 ? prev.cycleKey + 1 : prev.cycleKey,
+      isLocked: true,
+    }));
+  }, []);
+
+  const activeBackground = HERO_BACKGROUNDS[bgState.index];
+
   return (
     <section
       id="top"
       className="relative overflow-hidden rounded-[28px] bg-[#FAF8F5] px-6 py-7 text-[#10161C] shadow-[0_1px_3px_rgba(16,22,28,0.04)] transition-colors duration-200 dark:border dark:border-white/[0.07] dark:bg-[#11161F] dark:text-[#F4F6F9] dark:shadow-none sm:px-10 sm:py-10 lg:rounded-[36px] lg:px-14 lg:py-12"
     >
       {/* 4-part sequential hero background showcase */}
-      <HeroBackgroundSequence />
+      <HeroBackgroundSequence
+        activeIndex={bgState.index}
+        isLocked={bgState.isLocked}
+        cycleKey={bgState.cycleKey}
+        onAdvance={handleAdvanceBackground}
+      />
 
       {/* Top Bar inside Sheet 01 */}
-      <header className="relative z-10 mb-10 flex items-center justify-between gap-4 sm:gap-6 lg:mb-12">
+      <header className="relative z-20 mb-10 flex items-center justify-between gap-3 sm:gap-6 lg:mb-12">
         {/* Brand Mark + Name Lockup */}
         <div className="inline-flex shrink-0 items-center gap-3.5">
           <BrandLogo />
@@ -44,7 +86,7 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
           </a>
         </div>
 
-        {/* Header Actions: Coffee Break Pill + Theme Switch */}
+        {/* Header Actions: Coffee Break Pill + Background Selector + Theme Switch */}
         <div className="flex items-center gap-2 sm:gap-2.5">
           <a
             href={COFFEE_BREAK_URL}
@@ -64,6 +106,11 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
               aria-hidden="true"
             />
           </a>
+
+          <HeroBackgroundSelector
+            value={activeBackground.id}
+            onChange={handleSelectBackground}
+          />
 
           <ThemeToggle />
         </div>

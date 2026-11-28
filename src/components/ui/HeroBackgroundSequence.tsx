@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  useCallback,
   useEffect,
   useRef,
   useState,
@@ -9,34 +8,18 @@ import {
 } from "react";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import HeroStippleEntrance from "@/components/ui/HeroStippleEntrance";
+import { HERO_BACKGROUNDS } from "@/lib/heroBackgrounds";
 
-interface HeroVideoScene {
-  id: string;
-  basePath: string;
-  durationMs: number;
+interface HeroBackgroundSequenceProps {
+  activeIndex: number;
+  isLocked: boolean;
+  cycleKey: number;
+  onAdvance: () => void;
 }
 
-const STIPPLE_DURATION_MS = 10800;
 const VIDEO_FALLBACK_BUFFER_MS = 1500;
-const TOTAL_SCENES = 4;
-
-const HERO_VIDEO_SCENES: HeroVideoScene[] = [
-  {
-    id: "ribbons",
-    basePath: "/videos/hero-bg-ribbons",
-    durationMs: 6000,
-  },
-  {
-    id: "topography",
-    basePath: "/videos/hero-bg-topography",
-    durationMs: 6000,
-  },
-  {
-    id: "prism",
-    basePath: "/videos/hero-bg-prism",
-    durationMs: 6000,
-  },
-];
+const TOTAL_SCENES = HERO_BACKGROUNDS.length;
+const VIDEO_SCENES = HERO_BACKGROUNDS.slice(1);
 
 function subscribeReducedMotion(callback: () => void) {
   if (typeof window === "undefined") return () => {};
@@ -62,16 +45,22 @@ function getTabVisibleSnapshot() {
 }
 
 /**
- * Orchestrates all 4 hero section backgrounds in strict sequence on every page load:
- * 1. Mercury-inspired stipple particle entrance (canvas)
- * 2. Kinetic Architectural Ribbons (6s short video)
- * 3. Parametric Contour Topography (6s short video)
- * 4. Architectural Daylight & Orbital Arcs (6s short video)
+ * Renders the 4 hero section backgrounds:
+ * 0. Particle (Mercury-inspired stipple particle entrance canvas)
+ * 1. Kinetic (6s flowing glass ribbons video)
+ * 2. Parametric (6s contour topography video)
+ * 3. Architectural (6s daylight caustics & orbital arcs video)
  *
- * Each video loads progressively just ahead of its turn in sequence, adapts natively
- * to light/dark themes, pauses when offscreen or hidden, and honours reduced motion.
+ * When unlocked (default on page load), plays all 4 in strict sequence with progressive
+ * preloading. When the user manually picks a background from the header selector, locks
+ * and loops that chosen background seamlessly until another is selected.
  */
-export default function HeroBackgroundSequence() {
+export default function HeroBackgroundSequence({
+  activeIndex,
+  isLocked,
+  cycleKey,
+  onAdvance,
+}: HeroBackgroundSequenceProps) {
   const { theme } = useTheme();
   const containerRef = useRef<HTMLDivElement | null>(null);
   const videoRefs = useRef<Array<HTMLVideoElement | null>>([null, null, null]);
@@ -87,10 +76,7 @@ export default function HeroBackgroundSequence() {
     () => true
   );
 
-  const [sequence, setSequence] = useState({ index: 0, cycle: 0 });
   const [isInViewport, setIsInViewport] = useState(true);
-
-  const activeIndex = sequence.index;
   const isRunning = isInViewport && isTabVisible && !reducedMotion;
 
   // Pause sequence when hero section scrolls offscreen
@@ -109,26 +95,16 @@ export default function HeroBackgroundSequence() {
     return () => observer.disconnect();
   }, []);
 
-  const advanceSequence = useCallback(() => {
-    setSequence((prev) => {
-      const nextIndex = (prev.index + 1) % TOTAL_SCENES;
-      return {
-        index: nextIndex,
-        cycle: nextIndex === 0 ? prev.cycle + 1 : prev.cycle,
-      };
-    });
-  }, []);
-
-  // Advance from Scene 1 (Stipple canvas) to Scene 2 (first short video)
+  // Auto-advance from Particle (index 0) to Kinetic (index 1) when not manually locked
   useEffect(() => {
-    if (!isRunning || activeIndex !== 0) return;
+    if (!isRunning || isLocked || activeIndex !== 0) return;
 
     const timer = setTimeout(() => {
-      advanceSequence();
-    }, STIPPLE_DURATION_MS);
+      onAdvance();
+    }, HERO_BACKGROUNDS[0].durationMs);
 
     return () => clearTimeout(timer);
-  }, [activeIndex, isRunning, advanceSequence]);
+  }, [activeIndex, isLocked, isRunning, onAdvance]);
 
   // Control playback of the active video scene (indices 1, 2, 3) and pause inactive ones
   useEffect(() => {
@@ -152,7 +128,7 @@ export default function HeroBackgroundSequence() {
         const playPromise = video.play();
         if (playPromise !== undefined) {
           playPromise.catch(() => {
-            // If autoplay is blocked, fallback timer still advances cleanly
+            // If autoplay is blocked, fallback timer still advances cleanly when unlocked
           });
         }
       } else {
@@ -171,23 +147,23 @@ export default function HeroBackgroundSequence() {
       }
     });
 
-    if (activeIndex >= 1 && isRunning) {
-      const scene = HERO_VIDEO_SCENES[activeIndex - 1];
+    if (activeIndex >= 1 && isRunning && !isLocked) {
+      const scene = HERO_BACKGROUNDS[activeIndex];
       fallbackTimer = setTimeout(() => {
-        advanceSequence();
+        onAdvance();
       }, scene.durationMs + VIDEO_FALLBACK_BUFFER_MS);
     }
 
     return () => {
       if (fallbackTimer) clearTimeout(fallbackTimer);
     };
-  }, [activeIndex, isRunning, reducedMotion, theme, advanceSequence]);
+  }, [activeIndex, isLocked, isRunning, reducedMotion, theme, onAdvance]);
 
   // Progressive sequential loading: mount the active video and preload the immediate next video
   const nextIndex = (activeIndex + 1) % TOTAL_SCENES;
   const themeSuffix = theme === "dark" ? "dark" : "light";
   const showStipple = activeIndex === 0 || reducedMotion;
-  const mountStipple = showStipple || activeIndex === 1;
+  const mountStipple = showStipple || (!isLocked && activeIndex === 1);
 
   return (
     <div
@@ -195,29 +171,29 @@ export default function HeroBackgroundSequence() {
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
     >
-      {/* Scene 1: Existing Mercury-inspired stipple particle choreography */}
+      {/* Scene 1: Particle (Mercury-inspired stipple particle choreography) */}
       {mountStipple && (
         <div
           className={`absolute inset-0 transition-opacity duration-1000 ease-out ${
             showStipple ? "opacity-100" : "opacity-0"
           }`}
         >
-          <HeroStippleEntrance key={sequence.cycle} />
+          <HeroStippleEntrance key={cycleKey} />
         </div>
       )}
 
-      {/* Scenes 2–4: Bespoke short background videos loaded & played in sequence */}
+      {/* Scenes 2–4: Kinetic, Parametric, Architectural short videos */}
       {!reducedMotion &&
-        HERO_VIDEO_SCENES.map((scene, idx) => {
+        VIDEO_SCENES.map((scene, idx) => {
           const sceneIndex = idx + 1;
           const isActive = activeIndex === sceneIndex;
-          const isNext = nextIndex === sceneIndex;
+          const isNext = !isLocked && nextIndex === sceneIndex;
           const shouldMount = isActive || isNext;
 
-          if (!shouldMount) return null;
+          if (!shouldMount || !scene.videoBasePath) return null;
 
-          const webmSrc = `${scene.basePath}-${themeSuffix}.webm`;
-          const mp4Src = `${scene.basePath}-${themeSuffix}.mp4`;
+          const webmSrc = `${scene.videoBasePath}-${themeSuffix}.webm`;
+          const mp4Src = `${scene.videoBasePath}-${themeSuffix}.mp4`;
 
           return (
             <video
@@ -226,12 +202,13 @@ export default function HeroBackgroundSequence() {
                 videoRefs.current[idx] = el;
               }}
               muted
+              loop={isLocked}
               playsInline
               preload="auto"
               tabIndex={-1}
               onEnded={() => {
-                if (activeIndex === sceneIndex) {
-                  advanceSequence();
+                if (!isLocked && activeIndex === sceneIndex) {
+                  onAdvance();
                 }
               }}
               className={`absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-1000 ease-out ${
