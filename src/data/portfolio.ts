@@ -21,7 +21,6 @@ import caseCheckoutFlowImg from "@/assets/images/case_checkout_flow_179570451792
 import caseAtomAtelierDashboardsImg from "@/assets/images/case_atom_atelier_dashboards_1795704499525.jpg";
 import caseRoamTogetherImg from "@/assets/images/case_roam_together_1795704516761.jpg";
 import caseLyssnupPlayerImg from "@/assets/images/case_lyssnup_player_1795704525917.jpg";
-import caseCodyPhilipsImg from "@/assets/images/case_cody_philips_1795704499592.jpg";
 import caseWealthSaasLandingsImg from "@/assets/images/case_wealth_saas_landings_1795704509156.jpg";
 import caseHozahBrandSpatialImg from "@/assets/images/case_hozah_brand_spatial_1795704518520.jpg";
 
@@ -592,28 +591,6 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseLyssnupPlayerImg,
     imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
-  },
-  {
-    id: "cody-philips",
-    title: "Cody.Philips Executive",
-    domain: "Web & Editorial · Brand UX",
-    year: "2024",
-    category: "Product Strategy",
-    icon: "briefcase",
-    summary:
-      "Multi-page executive recruitment website pairing authoritative editorial typography with deep royal purple and warm gold accents.",
-    problem:
-      "Boutique C-suite search firms frequently blend into generic corporate templates that fail to convey discretion and senior-level authority.",
-    role: "Lead Web & Brand Designer · Information Architecture, Editorial Direction & Web UI.",
-    outcome:
-      "Established a distinctive multi-page web presence positioned around 'Refined Talent Architecture'.",
-    highlights: [
-      "Structured clear journeys for both board-level hiring clients and confidential executive candidates.",
-      "Paired high-contrast editorial headings with disciplined grid spacing and warm gold rules.",
-      "Designed responsive practice-area index pages and partner profile templates.",
-    ],
-    image: caseCodyPhilipsImg,
-    imageAlt: "Refined London gallery interior with fluted dark marble columns, deep plum panels, and brushed-brass trim",
   },
   {
     id: "wealth-saas-landings",
