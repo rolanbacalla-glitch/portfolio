@@ -22,7 +22,10 @@ const SITE_TITLE = "Rolan Bacalla — UX/UI & Product Designer";
 const SITE_DESCRIPTION =
   "London-based UX/UI and product designer turning complex product ideas into clear, intuitive digital experiences across connected audio, mobile apps, and design systems.";
 
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.APP_URL;
+const rawSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  process.env.APP_URL ||
+  "https://rolanbacalla.online";
 const metadataBase = (() => {
   if (!rawSiteUrl) return undefined;
   try {
