@@ -82,3 +82,29 @@
 ::-webkit-scrollbar-thumb:hover {
   background: var(--scrollbar-thumb-hover);
 }
+
+/* Disable default press-and-hold OS flyout, callout, and selection menus on mobile/touch devices */
+@media (hover: none), (pointer: coarse) {
+  html,
+  body,
+  body * {
+    -webkit-touch-callout: none !important;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a,
+  img,
+  video {
+    -webkit-user-drag: none;
+  }
+
+  input,
+  textarea,
+  [contenteditable="true"] {
+    -webkit-touch-callout: default !important;
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}

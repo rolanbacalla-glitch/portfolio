@@ -3,6 +3,7 @@ import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
+import MobileTouchGuard from "@/components/providers/MobileTouchGuard";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
@@ -107,6 +108,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full bg-[#EAECEF] text-[#10161C] transition-colors duration-200 dark:bg-[#070A0E] dark:text-[#F4F6F9] font-sans">
         <ThemeProvider>
+          <MobileTouchGuard />
           <SmoothScrollProvider>{children}</SmoothScrollProvider>
         </ThemeProvider>
         {process.env.NEXT_PUBLIC_GA_ID && (
