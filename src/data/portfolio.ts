@@ -317,7 +317,7 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "disc",
     summary:
-      "Album-art-forward Spotify web player (lyssnup.rolanbacalla.online) built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
+      "Album-art-forward Spotify web player built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
     problem:
       "Desktop streaming clients often feel like cluttered spreadsheets rather than dedicated, distraction-free listening instruments.",
     role: "Product Designer & Engineer · Audio UI, Dual-Theme System & Spotify SDK Integration.",
