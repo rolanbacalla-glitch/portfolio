@@ -19,7 +19,6 @@ import caseSmartChargeEvImg from "@/assets/images/case_smartcharge_ev_1795704497
 import caseTokenArchitectureSpecImg from "@/assets/images/case_token_architecture_spec_1795704505964.jpg";
 import caseCheckoutFlowImg from "@/assets/images/case_checkout_flow_1795704517929.jpg";
 import caseAtomAtelierDashboardsImg from "@/assets/images/case_atom_atelier_dashboards_1795704499525.jpg";
-import caseRoamTogetherImg from "@/assets/images/case_roam_together_1795704516761.jpg";
 import caseLyssnupPlayerImg from "@/assets/images/case_lyssnup_player_1795704525917.jpg";
 import caseWealthSaasLandingsImg from "@/assets/images/case_wealth_saas_landings_1795704509156.jpg";
 import caseHozahBrandSpatialImg from "@/assets/images/case_hozah_brand_spatial_1795704518520.jpg";
@@ -571,28 +570,6 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseAtomAtelierDashboardsImg,
     imageAlt: "Modular dark obsidian glass bento planes with subtle emerald and cobalt edge reflections",
-  },
-  {
-    id: "roam-together",
-    title: "Roam Together",
-    domain: "Consumer Mobile · Social Maps",
-    year: "2024",
-    category: "Digital Experiences",
-    icon: "map",
-    summary:
-      "Collaborative mobile travel app combining curated destination cards, shared group voting, and interactive route maps.",
-    problem:
-      "Friends co-planning weekend city breaks struggled to reconcile saved pins and group preferences inside a single mobile view.",
-    role: "Product Designer · Mobile UX/UI, Map Overlay Ergonomics & Visual Direction.",
-    outcome:
-      "Crafted a warm, tactile mobile showcase uniting map exploration and shared itinerary cards.",
-    highlights: [
-      "Paired split-sheet map views with swipeable destination cards for effortless one-handed browsing.",
-      "Designed lightweight group voting chips so travellers converge on activities quickly.",
-      "Used a warm terracotta-and-amber accent system to evoke sunlit editorial travel guides.",
-    ],
-    image: caseRoamTogetherImg,
-    imageAlt: "Sunlit terracotta stone terrace table with folded linen topographic map and brushed-brass compass",
   },
   {
     id: "wealth-saas-landings",
