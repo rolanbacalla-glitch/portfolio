@@ -330,7 +330,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseLyssnupPlayerImg,
     imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
-    liveUrl: "https://lyssna.rolanbacalla.online/",
+    liveUrl: "https://lyssnup.rolanbacalla.online/",
     liveLabel: "Open live project",
   },
   {
