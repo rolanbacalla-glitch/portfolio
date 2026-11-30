@@ -573,21 +573,21 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "lyssnup-player",
     title: "LyssnUP Music Player",
-    domain: "Desktop & Tablet · Audio UI",
+    domain: "Web & Tablet · Spotify Audio UI",
     year: "2024",
     category: "Digital Experiences",
     icon: "disc",
     summary:
-      "Dual-mode desktop and tablet music streaming player rendered in obsidian dark and studio-grey themes with tactile playback controls.",
+      "Album-art-forward Spotify web player (lyssnup.rolanbacalla.online) built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
     problem:
-      "Desktop streaming apps often feel like cluttered web wrappers rather than dedicated, album-art-forward listening instruments.",
-    role: "Product Designer · Audio UI Exploration, Dual-Theme Craft & Spatial Layout.",
+      "Desktop streaming clients often feel like cluttered spreadsheets rather than dedicated, distraction-free listening instruments.",
+    role: "Product Designer & Engineer · Audio UI, Dual-Theme System & Spotify SDK Integration.",
     outcome:
-      "Designed a responsive widescreen player celebrating cover art, queue clarity, and tactile transport controls.",
+      "Shipped a responsive widescreen player that puts cover art, queue clarity, and tactile transport controls at the centre of the listening experience.",
     highlights: [
-      "Crafted a smooth album cover-flow stage paired with lossless audio quality telemetry.",
-      "Balanced obsidian dark and warm studio-grey themes with warm orange hardware-inspired accents.",
-      "Optimised touch targets for tablet bedside/desk stands alongside desktop keyboard shortcuts.",
+      "Integrated the Spotify Web API and Web Playback SDK for real-time OAuth playback, queue control, and track telemetry.",
+      "Balanced obsidian dark and warm studio-grey themes with hardware-inspired amber accents and WCAG-compliant contrast.",
+      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless transport control.",
     ],
     image: caseLyssnupPlayerImg,
     imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
