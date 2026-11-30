@@ -238,7 +238,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseStreamMagicImg,
     imageAlt: "Brushed dark aluminium hi-fi streaming amplifier with crisp display",
-  },
+  },
   {
     id: "melomania-connect",
     title: "Melomania Connect",
@@ -260,31 +260,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseMelomaniaImg,
     imageAlt: "Matte charcoal true-wireless earbuds beside open charging case on stone",
-  },
-  {
-    id: "travel-kin",
-    title: "Travel Kin",
-    domain: "Travel Planning · Product Design",
-    year: "2025",
-    category: "Product Strategy",
-    icon: "compass",
-    summary:
-      "Designed a travel companion experience helping people organise itineraries, shared plans, and decisions with far less friction.",
-    problem:
-      "Group and solo trip planning frequently scatters across spreadsheets, chat threads, and saved links—leaving key decisions unclear.",
-    role: "End-to-end UX/UI design, user flows, product structure, and visual direction.",
-    outcome:
-      "Established a structured, calm planning experience with clear visibility of daily schedules, tasks, and shared choices.",
-    highlights: [
-      "Mapped end-to-end trip lifecycle from early inspiration to day-by-day on-the-ground navigation.",
-      "Designed modular itinerary cards that surface timing, notes, and status without visual noise.",
-      "Built an interactive prototype to test itinerary editing and group collaboration flows.",
-    ],
-    image: caseTravelKinImg,
-    imageAlt: "Sunlit Mediterranean architectural terrace overlooking calm sea horizon",
-    liveUrl: "https://travel.rolanbacalla.online/",
-    liveLabel: "Open live project",
-  },
+  },
   {
     id: "design-systems",
     title: "Design Systems Foundations",
@@ -308,7 +284,53 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Modular geometric ceramic and frosted glass design system blocks",
     liveUrl: "https://design.rolanbacalla.online/",
     liveLabel: "Inspect system",
-  },
+  },
+  {
+    id: "travel-kin",
+    title: "Travel Kin",
+    domain: "Travel Planning · Product Design",
+    year: "2025",
+    category: "Product Strategy",
+    icon: "compass",
+    summary:
+      "Designed a travel companion experience helping people organise itineraries, shared plans, and decisions with far less friction.",
+    problem:
+      "Group and solo trip planning frequently scatters across spreadsheets, chat threads, and saved links—leaving key decisions unclear.",
+    role: "End-to-end UX/UI design, user flows, product structure, and visual direction.",
+    outcome:
+      "Established a structured, calm planning experience with clear visibility of daily schedules, tasks, and shared choices.",
+    highlights: [
+      "Mapped end-to-end trip lifecycle from early inspiration to day-by-day on-the-ground navigation.",
+      "Designed modular itinerary cards that surface timing, notes, and status without visual noise.",
+      "Built an interactive prototype to test itinerary editing and group collaboration flows.",
+    ],
+    image: caseTravelKinImg,
+    imageAlt: "Sunlit Mediterranean architectural terrace overlooking calm sea horizon",
+    liveUrl: "https://travel.rolanbacalla.online/",
+    liveLabel: "Open live project",
+  },
+  {
+    id: "lyssnup-player",
+    title: "LyssnUP Music Player",
+    domain: "Web & Tablet · Spotify Audio UI",
+    year: "2024",
+    category: "Digital Experiences",
+    icon: "disc",
+    summary:
+      "Album-art-forward Spotify web player (lyssnup.rolanbacalla.online) built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
+    problem:
+      "Desktop streaming clients often feel like cluttered spreadsheets rather than dedicated, distraction-free listening instruments.",
+    role: "Product Designer & Engineer · Audio UI, Dual-Theme System & Spotify SDK Integration.",
+    outcome:
+      "Shipped a responsive widescreen player that puts cover art, queue clarity, and tactile transport controls at the centre of the listening experience.",
+    highlights: [
+      "Integrated the Spotify Web API and Web Playback SDK for real-time OAuth playback, queue control, and track telemetry.",
+      "Balanced obsidian dark and warm studio-grey themes with hardware-inspired amber accents and WCAG-compliant contrast.",
+      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless transport control.",
+    ],
+    image: caseLyssnupPlayerImg,
+    imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
+  },
   {
     id: "football-insights",
     title: "Football Insights",
@@ -332,7 +354,30 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Football Insights tactical dashboard showing pitch telemetry and player analytics",
     liveUrl: "https://footy.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
+  {
+    id: "cambridge-audio-oled",
+    title: "EVO 150 & CXN Display UI",
+    domain: "Embedded Hardware · Audio UX",
+    year: "2024",
+    category: "Digital Experiences",
+    icon: "cpu",
+    summary:
+      "Unified front-panel OLED/LCD display states across EVO 150, CXN, and EXN hardware streamers with 3-metre living-room legibility.",
+    problem:
+      "Listeners controlling hi-fi streamers via dual-concentric rotary dials needed instant visual clarity from across the room while staying synced with mobile apps.",
+    role: "Lead Product Designer · Embedded Display UI, Companion Sync & UK Listener Research.",
+    outcome:
+      "Achieved 90% task completion and 25% faster Wi-Fi onboarding while cutting source-switching friction by 15%.",
+    metrics: ["90% Task Completion", "+25% Setup Speed", "-15% Source Friction"],
+    highlights: [
+      "Designed 3-metre glanceable OLED typography, dB volume arcs, and rotary input selectors.",
+      "Mapped 3 UK listener archetypes across an 18-screen zero-IP Wi-Fi onboarding flow.",
+      "Synchronised real-time playback and source states between StreamMagic mobile surfaces and physical bezels.",
+    ],
+    image: caseCambridgeAudioOledImg,
+    imageAlt: "Brushed dark aluminium hi-fi streamer with dual-concentric rotary dial and glowing OLED display on slate",
+  },
   {
     id: "lynda-plus",
     title: "Lynda Plus",
@@ -356,7 +401,7 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Minimalist London UX studio desk with research synthesis display",
     liveUrl: "https://lynda.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "nest-wallet",
     title: "Nest Wallet",
@@ -380,30 +425,7 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Sculpted dark frosted obsidian glass slabs with soft emerald edge light",
     liveUrl: "https://wallet.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
-  {
-    id: "cambridge-audio-oled",
-    title: "EVO 150 & CXN Display UI",
-    domain: "Embedded Hardware · Audio UX",
-    year: "2024",
-    category: "Digital Experiences",
-    icon: "cpu",
-    summary:
-      "Unified front-panel OLED/LCD display states across EVO 150, CXN, and EXN hardware streamers with 3-metre living-room legibility.",
-    problem:
-      "Listeners controlling hi-fi streamers via dual-concentric rotary dials needed instant visual clarity from across the room while staying synced with mobile apps.",
-    role: "Lead Product Designer · Embedded Display UI, Companion Sync & UK Listener Research.",
-    outcome:
-      "Achieved 90% task completion and 25% faster Wi-Fi onboarding while cutting source-switching friction by 15%.",
-    metrics: ["90% Task Completion", "+25% Setup Speed", "-15% Source Friction"],
-    highlights: [
-      "Designed 3-metre glanceable OLED typography, dB volume arcs, and rotary input selectors.",
-      "Mapped 3 UK listener archetypes across an 18-screen zero-IP Wi-Fi onboarding flow.",
-      "Synchronised real-time playback and source states between StreamMagic mobile surfaces and physical bezels.",
-    ],
-    image: caseCambridgeAudioOledImg,
-    imageAlt: "Brushed dark aluminium hi-fi streamer with dual-concentric rotary dial and glowing OLED display on slate",
-  },
+  },
   {
     id: "coffee-break-hub",
     title: "Coffee Break",
@@ -432,7 +454,7 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Matte ceramic V60 pour-over dripper beside interlocking ceramic puzzle tiles on warm pale oak",
     liveUrl: COFFEE_BREAK_URL,
     liveLabel: "Play Coffee Break",
-  },
+  },
   {
     id: "apex-strategist",
     title: "Apex Strategist",
@@ -455,7 +477,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseApexStrategistImg,
     imageAlt: "Sculptural brushed-brass, dark-slate, and emerald-glass architectural balance blocks on obsidian stone",
-  },
+  },
   {
     id: "smartcharge-ev",
     title: "SmartCharge EV",
@@ -478,7 +500,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseSmartChargeEvImg,
     imageAlt: "Minimalist matte off-white and charcoal home EV wallbox charger on a poured-concrete wall",
-  },
+  },
   {
     id: "token-architecture-spec",
     title: "Multi-Platform Token Library",
@@ -503,7 +525,7 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "Three stepped tiers of ceramic, brushed aluminium, and frosted glass design token swatches",
     liveUrl: "https://design.rolanbacalla.online/",
     liveLabel: "Inspect system",
-  },
+  },
   {
     id: "checkout-flow",
     title: "Checkout Flow Optimisation",
@@ -525,7 +547,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseCheckoutFlowImg,
     imageAlt: "Matte stone-grey luxury parcel box and brushed-metal payment card on a dark limestone tray",
-  },
+  },
   {
     id: "atom-atelier-dashboards",
     title: "Atom Ledger & Atelier",
@@ -547,7 +569,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseAtomAtelierDashboardsImg,
     imageAlt: "Modular dark obsidian glass bento planes with subtle emerald and cobalt edge reflections",
-  },
+  },
   {
     id: "roam-together",
     title: "Roam Together",
@@ -569,29 +591,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseRoamTogetherImg,
     imageAlt: "Sunlit terracotta stone terrace table with folded linen topographic map and brushed-brass compass",
-  },
-  {
-    id: "lyssnup-player",
-    title: "LyssnUP Music Player",
-    domain: "Web & Tablet · Spotify Audio UI",
-    year: "2024",
-    category: "Digital Experiences",
-    icon: "disc",
-    summary:
-      "Album-art-forward Spotify web player (lyssnup.rolanbacalla.online) built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
-    problem:
-      "Desktop streaming clients often feel like cluttered spreadsheets rather than dedicated, distraction-free listening instruments.",
-    role: "Product Designer & Engineer · Audio UI, Dual-Theme System & Spotify SDK Integration.",
-    outcome:
-      "Shipped a responsive widescreen player that puts cover art, queue clarity, and tactile transport controls at the centre of the listening experience.",
-    highlights: [
-      "Integrated the Spotify Web API and Web Playback SDK for real-time OAuth playback, queue control, and track telemetry.",
-      "Balanced obsidian dark and warm studio-grey themes with hardware-inspired amber accents and WCAG-compliant contrast.",
-      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless transport control.",
-    ],
-    image: caseLyssnupPlayerImg,
-    imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
-  },
+  },
   {
     id: "wealth-saas-landings",
     title: "Wealth & SaaS Platforms",
@@ -613,7 +613,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     image: caseWealthSaasLandingsImg,
     imageAlt: "Sculptural architectural contrast of matte dark obsidian stone planes meeting sunlit alabaster limestone",
-  },
+  },
   {
     id: "hozah-brand-spatial",
     title: "Hozah Brand & Spatial",
