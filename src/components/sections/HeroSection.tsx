@@ -110,19 +110,19 @@ export default function HeroSection({ onSelectDiscipline }: HeroSectionProps) {
               </span>
             </div>
 
-            {/* Primary Display Headline — Preserving Your Hero Message */}
+            {/* Primary Display Headline */}
             <h1 className="mt-6 font-heading text-[2.5rem] font-extrabold leading-[1.03] tracking-[-0.04em] text-[#10161C] dark:text-[#F4F6F9] sm:text-[3.1rem] xl:text-[3.45rem]">
-              Designing digital products that feel clear, useful, and{" "}
+              Designing digital products that are clear, useful, and{" "}
               <span className="text-[#2CA884] dark:text-[#54D6AE]">
-                beautifully resolved.
+                built to last.
               </span>
             </h1>
 
             {/* Lead Copy */}
             <p className="mt-5 max-w-[440px] text-[15px] leading-[1.65] text-[#6B7280] dark:text-[#9CA6B5]">
-              London-based UX/UI designer creating product experiences across
-              audio, tools, and digital platforms — with a strong focus on
-              usability, systems thinking, and polished interaction design.
+              London-based UX/UI designer shaping hi-fi audio apps, fintech
+              products, and multi-platform design systems — with an emphasis on
+              usability, craft, and engineering alignment.
             </p>
           </div>
         </div>

@@ -48,8 +48,8 @@ export default function AboutContactSection() {
 
             <p className="mt-4 max-w-xl text-[16px] leading-[1.65] text-[#3D4550] dark:text-[#9CA6B5]">
               I’m currently open to UK product design roles, UX/UI consultancy,
-              and freelance collaborations. If you’re building something that
-              needs thoughtful, systems-led design, I’d love to hear about it.
+              and freelance collaborations. If you’re shipping a product that
+              needs clear UX and systems-level craft, I’d love to hear about it.
             </p>
           </div>
 

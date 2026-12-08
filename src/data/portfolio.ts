@@ -111,7 +111,7 @@ export const heroDisciplines: DisciplineCard[] = [
     id: "strategy",
     titleTop: "Product",
     titleBottom: "Strategy",
-    subtitle: "Find clarity. Build differently.",
+    subtitle: "Research, framing, and product direction.",
     icon: "lightbulb",
     image: heroStrategyImg,
     imageAlt: "Curved modern glass architecture rising against a blue sky",
@@ -123,7 +123,7 @@ export const heroDisciplines: DisciplineCard[] = [
     id: "experiences",
     titleTop: "Digital",
     titleBottom: "Experiences",
-    subtitle: "Design products people love.",
+    subtitle: "End-to-end iOS, Android, and web UX.",
     icon: "monitor",
     image: heroExperiencesImg,
     imageAlt:
@@ -137,7 +137,7 @@ export const heroDisciplines: DisciplineCard[] = [
     id: "systems",
     titleTop: "Design",
     titleBottom: "Systems",
-    subtitle: "Turn insights into scalable craft.",
+    subtitle: "Tokens, components, and multi-platform scale.",
     icon: "chart",
     image: heroSystemsImg,
     imageAlt: "Sculptural mint and emerald layered geometric waves",
@@ -157,7 +157,7 @@ export const approachSteps: ApproachStep[] = [
     summary:
       "Explore user needs, behaviours, and friction broadly through qualitative research and UX audits.",
     detail:
-      "Open the first diamond wide—speaking with users, auditing existing journeys, and gathering real-world context before assuming a solution.",
+      "Speak with users, audit existing journeys, and gather real-world context before jumping to solutions.",
     deliverables: [
       "User interviews & field insight",
       "Heuristic & usability audits",
@@ -173,7 +173,7 @@ export const approachSteps: ApproachStep[] = [
     summary:
       "Synthesise research into a sharp problem statement, clear user flows, and prioritised scope.",
     detail:
-      "Narrow the first diamond down to what genuinely matters—aligning product stakeholders around the core UX opportunity and measurable outcomes.",
+      "Align product stakeholders around the core UX opportunity, clear user flows, and measurable outcomes.",
     deliverables: [
       "Research synthesis & themes",
       "Problem framing & priorities",
@@ -189,7 +189,7 @@ export const approachSteps: ApproachStep[] = [
     summary:
       "Explore multiple interface directions, interactive prototypes, and reusable design-system patterns.",
     detail:
-      "Expand the second diamond to test competing solutions—co-designing with engineers, iterating wireframes, and building scalable UI components.",
+      "Test competing solutions early—co-designing with engineers, iterating wireframes, and building scalable UI components.",
     deliverables: [
       "Wireframes & UI exploration",
       "Interactive Figma prototypes",
@@ -205,7 +205,7 @@ export const approachSteps: ApproachStep[] = [
     summary:
       "Validate with real users, refine edge cases, and partner closely with engineers through launch.",
     detail:
-      "Converge on the strongest tested experience—finalising accessible specs, micro-interaction polish, and QA support so the shipped product feels resolved.",
+      "Validate with real users, finalise accessible specs, and support engineers through QA so the shipped product holds up in practice.",
     deliverables: [
       "Usability testing & iteration",
       "Developer handoff specs",
