@@ -224,20 +224,20 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "audio",
     summary:
-      "Improved a hi-fi streaming companion experience for listeners managing playback, sources, and connected audio hardware.",
+      "Making everyday hi-fi streaming feel effortless—giving listeners a calmer way to switch sources, manage queues, and control hardware from their phone.",
     problem:
-      "Listeners navigating multi-source hi-fi streamers faced fragmented controls and dense settings across playback, queue management, and device configuration.",
-    role: "UX/UI design, interaction design, design systems, and usability refinement.",
+      "Hi-fi listeners jumping between streaming services, local libraries, and physical inputs had to dig through scattered controls and overly technical device menus.",
+    role: "UX/UI Designer · Interaction Design, Design Systems & Usability Refinement.",
     outcome:
-      "Delivered a calmer, more intuitive control hierarchy that reduced friction across everyday listening and device switching.",
+      "Created a clearer, calmer control hierarchy so listeners can pick up their phone and play music without hunting through settings.",
     highlights: [
-      "Restructured core playback and source-switching navigation for one-handed mobile control.",
-      "Simplified hardware setup and room-level settings into progressive, scannable flows.",
-      "Aligned dark-mode surface elevation and typography across iOS and Android screens.",
+      "Reworked core playback and source switching so everyday controls sit naturally within reach for one-handed use.",
+      "Broke complex hardware setup and room settings into gentle, step-by-step flows.",
+      "Brought dark-mode surfaces and typography into alignment across both iOS and Android.",
     ],
     image: caseStreamMagicImg,
     imageAlt: "Brushed dark aluminium hi-fi streaming amplifier with crisp display",
-  },
+  },
   {
     id: "melomania-connect",
     title: "Melomania Connect",
@@ -246,20 +246,20 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "headphones",
     summary:
-      "Designed companion features for wireless earbuds, covering ANC, transparency mode, equaliser presets, and custom touch controls.",
+      "A companion app for wireless earbuds that turns noise cancellation, EQ tuning, and touch controls into simple, tactile everyday adjustments.",
     problem:
-      "Audio hardware controls such as active noise cancellation, EQ bands, and gesture mapping often overwhelm users on smaller mobile viewports.",
-    role: "Product design, feature UX, settings architecture, and reusable UI components.",
+      "Packed audio controls like ANC modes, multi-band EQ, and gesture mapping easily feel cramped and fiddly on smaller phone screens.",
+    role: "Product Designer · Feature UX, Settings Architecture & Reusable UI Components.",
     outcome:
-      "Created clearer visual feedback and everyday usability for key listening modes and personalisation controls.",
+      "Gave listeners clearer visual feedback and more forgiving, comfortable controls for shaping how their earbuds sound and behave.",
     highlights: [
-      "Crafted tactile ANC and transparency state switchers with immediate visual hierarchy.",
-      "Redesigned multi-band equaliser interactions for effortless thumb adjustment.",
-      "Clarified left/right earbud touch-control customisation to reduce accidental inputs.",
+      "Designed tactile ANC and transparency mode switchers with instant, unmistakable visual feedback.",
+      "Refined the multi-band equaliser so tweaking sound feels smooth and natural under the thumb.",
+      "Simplified left and right earbud touch mapping to help prevent accidental taps.",
     ],
     image: caseMelomaniaImg,
     imageAlt: "Matte charcoal true-wireless earbuds beside open charging case on stone",
-  },
+  },
   {
     id: "design-systems",
     title: "Design Systems Foundations",
@@ -268,22 +268,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Design Systems",
     icon: "layers",
     summary:
-      "Scalable UI foundations, reusable components, and tokenised patterns supporting visual consistency and smooth engineering handoff.",
+      "Shared UI foundations, tokens, and accessible components built to help designers and engineers ship consistent products faster.",
     problem:
-      "Growing multi-screen products accumulate inconsistent spacing, ad-hoc component states, and avoidable engineering rework.",
-    role: "Design systems architecture, token modelling, accessibility auditing, and documentation.",
+      "As product teams grow across multiple screens, small inconsistencies in spacing, states, and colour creep in and slow everyone down during build.",
+    role: "Design Systems Lead · Token Architecture, Accessibility Auditing & Documentation.",
     outcome:
-      "Accelerated interface assembly across product surfaces while raising WCAG contrast and interaction consistency.",
+      "Sped up day-to-day interface design while raising accessibility contrast and giving engineers predictable patterns to build from.",
     highlights: [
-      "Defined semantic colour, spacing, elevation, and typographic scales across light and dark modes.",
-      "Documented interactive states—hover, focus-visible, disabled, and loading—for core components.",
-      "Partnered with front-end engineers to mirror Figma component APIs cleanly in code.",
+      "Set up clear colour, spacing, elevation, and type scales that hold up cleanly across light and dark modes.",
+      "Mapped out every interactive state—hover, focus, disabled, and loading—so nothing is left to guesswork in handoff.",
+      "Worked closely with front-end engineers so Figma component names and props mirrored production code.",
     ],
     image: caseDesignSystemsImg,
     imageAlt: "Modular geometric ceramic and frosted glass design system blocks",
     liveUrl: "https://design.rolanbacalla.online/",
     liveLabel: "Inspect system",
-  },
+  },
   {
     id: "travel-kin",
     title: "Travel Kin",
@@ -292,22 +292,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "compass",
     summary:
-      "Designed a travel companion experience helping people organise itineraries, shared plans, and decisions with far less friction.",
+      "A calm trip-planning companion that brings itineraries, shared decisions, and travel notes out of messy group chats and into one place.",
     problem:
-      "Group and solo trip planning frequently scatters across spreadsheets, chat threads, and saved links—leaving key decisions unclear.",
-    role: "End-to-end UX/UI design, user flows, product structure, and visual direction.",
+      "Planning a trip with friends or family usually ends up buried across spreadsheets, pinned links, and long chat threads—making simple decisions feel exhausting.",
+    role: "End-to-End Product Designer · User Flows, Product Structure & Visual Direction.",
     outcome:
-      "Established a structured, calm planning experience with clear visibility of daily schedules, tasks, and shared choices.",
+      "Shaped a relaxed, easy-to-scan planning experience where everyone can see the daily schedule, open tasks, and agreed plans at a glance.",
     highlights: [
-      "Mapped end-to-end trip lifecycle from early inspiration to day-by-day on-the-ground navigation.",
-      "Designed modular itinerary cards that surface timing, notes, and status without visual noise.",
-      "Built an interactive prototype to test itinerary editing and group collaboration flows.",
+      "Mapped the full journey from early trip ideas through to day-by-day plans on the ground.",
+      "Designed clean itinerary cards that show timings, notes, and status without cluttering the screen.",
+      "Built and tested an interactive prototype to smooth out editing and group decision flows.",
     ],
     image: caseTravelKinImg,
     imageAlt: "Sunlit Mediterranean architectural terrace overlooking calm sea horizon",
     liveUrl: "https://travel.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "verlune",
     title: "Verlune",
@@ -316,22 +316,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "disc",
     summary:
-      "Radio-first web audio app pairing live internet radio with connected streaming sources in obsidian dark and studio-grey themes.",
+      "A radio-first web audio player pairing live internet radio with connected streaming sources, wrapped in calm obsidian and studio-grey themes.",
     problem:
-      "Web radio directories and streaming clients often feel fragmented and cluttered rather than dedicated, distraction-free listening instruments.",
-    role: "Product Designer & Engineer · Radio UX, Multi-Source Streaming & Dual-Theme UI.",
+      "Most web radio directories and desktop players look like busy spreadsheets rather than inviting spaces built for actually enjoying music.",
+    role: "Product Designer & Builder · Radio UX, Multi-Source Playback & Dual-Theme UI.",
     outcome:
-      "Shipped a responsive listening instrument centred on live radio discovery with seamless switching into streaming sources and tactile transport controls.",
+      "Launched a focused, distraction-free listening app built around live radio discovery, seamless source switching, and tactile playback controls.",
     highlights: [
-      "Designed a radio-first tuning and discovery experience with unified switching across connected streaming sources.",
-      "Balanced obsidian dark and warm studio-grey themes with hardware-inspired amber accents and WCAG-compliant contrast.",
-      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless station and source control.",
+      "Centred the experience around live radio tuning while making it effortless to switch into connected streaming sources.",
+      "Paired obsidian dark and warm studio-grey themes with gentle amber accents and accessible contrast.",
+      "Tuned touch targets for tablet desk stands alongside keyboard shortcuts for quick desktop control.",
     ],
     image: caseLyssnupPlayerImg,
     imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",
     liveUrl: "https://lyssnup.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "football-insights",
     title: "Football Insights",
@@ -340,22 +340,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "trending",
     summary:
-      "Live tactical intelligence engine delivering Premier League pass networks, player recruitment metrics, and interactive match dynamics.",
+      "A tactical match companion turning Premier League pass networks, shot data, and scouting metrics into clear, readable visual stories.",
     problem:
-      "Supporters and tactical analysts face clunky, fragmented statistics dashboards that fail to convey spatial pitch dynamics and match momentum clearly.",
-    role: "Product strategy, data visualisation UX, tactical pitch modeling, and dark-theme interface craft.",
+      "Football fans and analysts often have to wade through dense tables and clunky charts that hide how a match actually unfolded on the pitch.",
+    role: "Product Designer · Data Visualisation UX, Tactical Pitch Modelling & Dark UI Craft.",
     outcome:
-      "Synthesised complex Opta event telemetry into intuitive shot maps, pitch territorial heatmaps, and clean comparative scouting cards.",
+      "Turned raw match event data into intuitive shot maps, territorial heatmaps, and straightforward player comparison cards.",
     highlights: [
-      "Designed high-density tactical pitch maps with responsive SVG coordinates and fluid pass network vectors.",
-      "Engineered scannable player comparison radars and recruitment cards with instant metric context.",
-      "Architected a focused dark tactical interface optimised for high visual contrast during live match scrutiny.",
+      "Built responsive pitch maps that show passing networks and attacking zones clearly at a glance.",
+      "Designed player comparison radars and scouting cards that give numbers immediate context.",
+      "Crafted a high-contrast dark interface tailored for comfortable reading during live matches.",
     ],
     image: caseFootballInsightsImg,
     imageAlt: "Football Insights tactical dashboard showing pitch telemetry and player analytics",
     liveUrl: "https://footy.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "cambridge-audio-oled",
     title: "EVO 150 & CXN Display UI",
@@ -364,21 +364,21 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "cpu",
     summary:
-      "Unified front-panel OLED/LCD display states across EVO 150, CXN, and EXN hardware streamers with 3-metre living-room legibility.",
+      "Designing front-panel hardware displays across the EVO 150, CXN, and EXN streamers so album art, volume, and inputs stay crisp from across the room.",
     problem:
-      "Listeners controlling hi-fi streamers via dual-concentric rotary dials needed instant visual clarity from across the room while staying synced with mobile apps.",
-    role: "Lead Product Designer · Embedded Display UI, Companion Sync & UK Listener Research.",
+      "People controlling hi-fi streamers with a physical rotary dial from their sofa need instant clarity at three metres away—while keeping everything in sync with the mobile app.",
+    role: "Lead Product Designer · Embedded Display UI, App Sync & UK Listener Research.",
     outcome:
-      "Achieved 90% task completion and 25% faster Wi-Fi onboarding while cutting source-switching friction by 15%.",
+      "Hit 90% task completion in usability testing, sped up Wi-Fi setup by 25%, and cut source-switching friction by 15%.",
     metrics: ["90% Task Completion", "+25% Setup Speed", "-15% Source Friction"],
     highlights: [
-      "Designed 3-metre glanceable OLED typography, dB volume arcs, and rotary input selectors.",
-      "Mapped 3 UK listener archetypes across an 18-screen zero-IP Wi-Fi onboarding flow.",
-      "Synchronised real-time playback and source states between StreamMagic mobile surfaces and physical bezels.",
+      "Designed large, glanceable OLED layouts for volume arcs, track details, and rotary input selection at living-room distance.",
+      "Mapped 3 UK listener archetypes across an 18-screen Wi-Fi onboarding journey with zero IP jargon.",
+      "Kept playback states and input changes seamlessly synced between the physical screen and the StreamMagic app.",
     ],
     image: caseCambridgeAudioOledImg,
     imageAlt: "Brushed dark aluminium hi-fi streamer with dual-concentric rotary dial and glowing OLED display on slate",
-  },
+  },
   {
     id: "lynda-plus",
     title: "Lynda Plus",
@@ -387,22 +387,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "research",
     summary:
-      "An insight synthesis workspace helping product teams turn qualitative research sessions into structured, actionable decisions faster.",
+      "A research synthesis workspace that helps product teams turn messy interview transcripts into clear, shareable decisions much faster.",
     problem:
-      "UX researchers and product managers spend hours tagging transcripts and clustering notes before stakeholders can act on findings.",
-    role: "Product strategy, UX architecture, research workflow design, and interface craft.",
+      "Researchers and PMs lose hours tagging transcripts and sorting sticky notes before anyone else on the team can act on what users actually said.",
+    role: "Product Designer · Workflow Architecture, Research UX & Interface Craft.",
     outcome:
-      "Streamlined synthesis from raw session notes to prioritised themes with transparent source traceability.",
+      "Connected raw session notes directly to prioritised themes so stakeholders can always trace recommendations back to real user quotes.",
     highlights: [
-      "Structured side-by-side transcript evidence and thematic clustering for fast verification.",
-      "Designed scannable research briefs tailored for hiring managers and product stakeholders.",
-      "Balanced dense analytical workflows with generous breathing room and clear typographic rhythm.",
+      "Paired interview transcripts side-by-side with emerging themes for quick, trustworthy verification.",
+      "Created clean, readable research summaries designed for busy product leads and stakeholders.",
+      "Kept dense analysis screens calm and approachable with generous spacing and clear hierarchy.",
     ],
     image: caseLyndaPlusImg,
     imageAlt: "Minimalist London UX studio desk with research synthesis display",
     liveUrl: "https://lynda.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "nest-wallet",
     title: "Nest Wallet",
@@ -411,22 +411,22 @@ export const caseStudies: CaseStudy[] = [
     category: "Design Systems",
     icon: "shield",
     summary:
-      "A protective transaction clarity layer inside a digital wallet that explains actions in plain English and flags high-risk approvals.",
+      "A safety layer for digital wallets that translates confusing transaction prompts into plain English and clearly flags risky approvals.",
     problem:
-      "Cryptic hex payloads and opaque signing prompts leave everyday wallet users vulnerable to irreversible mistakes and phishing.",
-    role: "Interaction design, risk-state communication patterns, and high-contrast UI systems.",
+      "Unreadable hex code and vague signing screens leave everyday people guessing what they are approving—opening the door to costly mistakes.",
+    role: "Product Designer · Interaction Design, Risk Communication & High-Contrast UI.",
     outcome:
-      "Transformed opaque signing screens into plain-language summaries with unmistakable risk hierarchy.",
+      "Replaced intimidating signing screens with plain-language breakdowns and an unmistakable risk hierarchy people can actually trust.",
     highlights: [
-      "Translated technical contract calls into readable human summaries before user confirmation.",
-      "Designed progressive warning tiers paired with explicit icons and clear copy—never colour alone.",
-      "Crafted a disciplined dark interface optimised for scanning critical figures accurately.",
+      "Rewrote cryptic contract approvals into straightforward human summaries before users confirm.",
+      "Built clear warning tiers pairing distinct icons with calm, direct copy—never relying on colour alone.",
+      "Designed a crisp dark interface that makes critical numbers and addresses easy to double-check.",
     ],
     image: caseNestWalletImg,
     imageAlt: "Sculpted dark frosted obsidian glass slabs with soft emerald edge light",
     liveUrl: "https://wallet.rolanbacalla.online/",
     liveLabel: "Open live project",
-  },
+  },
   {
     id: "coffee-break-hub",
     title: "Coffee Break",
@@ -435,27 +435,27 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "coffee",
     summary:
-      "An evolving collection of restorative browser rituals — spanning calm solo puzzles and tactile 1–2 player tabletop classics — unified on one modular design system for mindful focus breaks.",
+      "A growing collection of calm five-minute browser games—from solo puzzles to classic two-player boards—built on one modular, ad-free system.",
     problem:
-      "Short workday breaks easily get lost to endless scrolling or noisy games built to trap attention, while standalone web mini-games rarely share visual cohesion, accessibility, or a clean stopping point.",
-    role: "Ongoing product design, modular game-system architecture, interaction craft, accessibility, and procedural Web Audio.",
+      "Short breaks at work too often turn into mindless scrolling or noisy games designed to hook you, rather than offering a genuinely restorative pause.",
+    role: "Product Designer & Builder · Game System Architecture, Tactile UI, Accessibility & Web Audio.",
     outcome:
-      "Created an extensible, zero-account browser arcade governed by a calm one-round contract — supporting deterministic daily puzzles, Zen play, and local 2-player matches under one tactile language.",
+      "Built an expanding, no-login browser arcade with daily puzzles, relaxed Zen play, and local two-player matches that always respect your time.",
     metrics: [
       "Living Game Suite",
       "Solo & 2-Player Modes",
       "Zero-Account · Private",
     ],
     highlights: [
-      "Architected a reusable game-shell system that smoothly scales from solo spatial and colour puzzles to 8×8 tabletop classics such as Draughts and Chess as the library grows.",
-      "Designed colour-independent tactile pieces using engraved symbols, grooved surfaces, and crisp contrast—paired with procedural Web Audio soundscapes and spring motion.",
-      "Unified Daily Seeded, Zen, and local 2-Player play with full Light and Dark theme parity, keyboard accessibility, and privacy-by-default local persistence.",
+      "Designed a flexible game shell that comfortably hosts everything from quick colour and spatial puzzles to Draughts and Chess.",
+      "Crafted tactile, colour-blind-friendly pieces using subtle surface patterns, strong contrast, and gentle procedural audio cues.",
+      "Supported Daily, Zen, and local 2-Player modes with full light/dark theme parity, keyboard play, and private local saves.",
     ],
     image: caseCoffeeBreakHubImg,
     imageAlt: "Matte ceramic V60 pour-over dripper beside interlocking ceramic puzzle tiles on warm pale oak",
     liveUrl: COFFEE_BREAK_URL,
     liveLabel: "Play Coffee Break",
-  },
+  },
   {
     id: "apex-strategist",
     title: "Apex Strategist",
@@ -464,21 +464,21 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "trending",
     summary:
-      "Rules-based mobile portfolio experience replacing exchange clutter with Trade Advisor guardrails, allocation rules, and risk alerts.",
+      "A calmer mobile investing experience replacing noisy trading charts with plain-English guardrails, allocation rules, and gentle risk alerts.",
     problem:
-      "Retail investors managing volatile portfolios struggle with noisy candlestick charts, emotional trades, and unclear portfolio drift.",
+      "Everyday investors trying to stay disciplined often get rattled by frantic candlestick charts and complex rebalancing tools.",
     role: "Lead Product Designer · Product Strategy, Information Architecture & 12-Screen Mobile UI.",
     outcome:
-      "Drove a 25% lift in feature adoption, 40% reduction in rebalancing friction, and an 8.5/10 user trust score.",
+      "Lifted feature adoption by 25%, cut rebalancing friction by 40%, and earned an 8.5/10 user trust score in testing.",
     metrics: ["+25% Adoption", "-40% Friction", "8.5/10 UX Trust"],
     highlights: [
-      "Surfaced tabular GBP balances and drift health scores without overwhelming chart noise.",
-      "Created plain-English Trade Advisor guardrails with pre-trade risk previews.",
-      "Designed one-tap automated rebalance rules and calm threshold alerts.",
+      "Put clear GBP balances and portfolio health scores upfront without overwhelming chart clutter.",
+      "Added plain-English Trade Advisor checks so users can preview risk before committing.",
+      "Designed simple one-tap rebalancing rules paired with calm threshold alerts.",
     ],
     image: caseApexStrategistImg,
     imageAlt: "Sculptural brushed-brass, dark-slate, and emerald-glass architectural balance blocks on obsidian stone",
-  },
+  },
   {
     id: "smartcharge-ev",
     title: "SmartCharge EV",
@@ -487,21 +487,21 @@ export const caseStudies: CaseStudy[] = [
     category: "Digital Experiences",
     icon: "zap",
     summary:
-      "Cross-platform home EV charging ecosystem pairing departure-time mobile scheduling with a desktop kWh analytics and tariff workspace.",
+      "A connected home EV charging app and desktop energy portal helping drivers charge automatically at the cheapest overnight rates.",
     problem:
-      "EV drivers and fleet households lacked a unified way to automate off-peak overnight charging alongside transparent household energy billing.",
+      "EV households had no simple way to schedule charging around their morning departure while actually seeing how much off-peak tariffs saved them.",
     role: "Senior Product Designer · Cross-Platform UX, Tariff Flows & Responsive SaaS UI.",
     outcome:
-      "Unified 8 mobile companion screens and 3 desktop SaaS billing views around effortless off-peak automation.",
+      "Brought 8 mobile charging screens and 3 desktop energy views together around effortless overnight automation.",
     metrics: ["11 Synced Screens", "Off-Peak Automation", "Mobile + SaaS"],
     highlights: [
-      "Designed departure-ready mobile charge scheduling optimised around UK off-peak energy windows.",
-      "Built a desktop SaaS workspace tracking kWh consumption, tariff savings, and charger telemetry.",
-      "Maintained cohesive tokenised components across light-mode SaaS tables and mobile controls.",
+      "Designed departure-based scheduling tailored around UK off-peak energy windows.",
+      "Created a clean desktop view for tracking kWh usage, tariff savings, and live charger status.",
+      "Kept controls consistent and familiar across the mobile app and SaaS dashboard.",
     ],
     image: caseSmartChargeEvImg,
     imageAlt: "Minimalist matte off-white and charcoal home EV wallbox charger on a poured-concrete wall",
-  },
+  },
   {
     id: "token-architecture-spec",
     title: "Multi-Platform Token Library",
@@ -510,23 +510,23 @@ export const caseStudies: CaseStudy[] = [
     category: "Design Systems",
     icon: "layers",
     summary:
-      "End-to-end 3-tier W3C DTCG token specification governing semantic surfaces, typography, interactive states, and Figma-to-code parity.",
+      "A three-tier design token library keeping colours, typography, and interactive states consistent across web, iOS, and Android.",
     problem:
-      "Cross-platform teams shipping web and mobile apps simultaneously needed a single source of truth for light/dark polarity and accessible contrast.",
-    role: "Principal Design Systems Designer · Token Architecture & Engineering Hand-Off.",
+      "Teams shipping web and mobile apps in parallel needed one reliable source of truth for light and dark themes and accessible contrast.",
+    role: "Design Systems Designer · Token Architecture, Accessibility Spec & Developer Handoff.",
     outcome:
-      "Established 100% light and dark mode token parity with automated WCAG 2.2 AA contrast guardrails.",
+      "Delivered full light and dark mode parity with built-in WCAG 2.2 AA contrast checks that bridge Figma and production code.",
     metrics: ["3-Tier Tokens", "Light & Dark Parity", "WCAG 2.2 AA"],
     highlights: [
-      "Structured primitive, semantic, and component-scoped CSS/JSON tokens across surfaces and actions.",
-      "Specified focus-visible rings, target-size minimums, and reduced-motion fallbacks across every primitive.",
-      "Aligned Figma Variables directly with production Tailwind CSS v4 custom properties.",
+      "Organised tokens into clear primitive, semantic, and component layers for surfaces and actions.",
+      "Defined focus rings, minimum tap targets, and reduced-motion fallbacks as non-negotiable defaults.",
+      "Matched Figma Variables 1:1 with Tailwind CSS v4 custom properties so handoff stays frictionless.",
     ],
     image: caseTokenArchitectureSpecImg,
     imageAlt: "Three stepped tiers of ceramic, brushed aluminium, and frosted glass design token swatches",
     liveUrl: "https://design.rolanbacalla.online/",
     liveLabel: "Inspect system",
-  },
+  },
   {
     id: "checkout-flow",
     title: "Checkout Flow Optimisation",
@@ -535,20 +535,20 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "cart",
     summary:
-      "Streamlined 7-screen mobile checkout reducing form friction through progressive disclosure, clear delivery tiers, and high-trust payment review.",
+      "A streamlined 7-screen mobile checkout designed to remove last-minute delivery surprises and make paying on the move effortless.",
     problem:
-      "Mobile shoppers were abandoning baskets mid-checkout due to long single-page forms, late delivery-fee surprises, and ambiguous error states.",
-    role: "Product Designer · Conversion Optimisation, Form UX & Mobile Prototyping.",
+      "Shoppers were dropping off mid-checkout because of long single-page forms, hidden shipping costs, and unhelpful error messages.",
+    role: "Product Designer · Conversion UX, Form Ergonomics & Mobile Prototyping.",
     outcome:
-      "Delivered a focused 7-step mobile flow with upfront shipping clarity and inline validation.",
+      "Turned a cluttered checkout into a calm, 7-step mobile journey with upfront pricing clarity and forgiving inline validation.",
     highlights: [
-      "Broke dense address and payment inputs into calm, thumb-friendly progressive steps.",
-      "Surfaced delivery dates and total GBP cost breakdowns early to eliminate basket shock.",
-      "Designed unmistakable inline field recovery and high-trust order confirmation states.",
+      "Split dense address and card fields into relaxed, thumb-friendly steps.",
+      "Showed delivery dates and full GBP totals early so shoppers never face a surprise at the final tap.",
+      "Crafted clear inline error recovery and a reassuring order confirmation flow.",
     ],
     image: caseCheckoutFlowImg,
     imageAlt: "Matte stone-grey luxury parcel box and brushed-metal payment card on a dark limestone tray",
-  },
+  },
   {
     id: "atom-atelier-dashboards",
     title: "Atom Ledger & Atelier",
@@ -557,20 +557,20 @@ export const caseStudies: CaseStudy[] = [
     category: "Design Systems",
     icon: "layout",
     summary:
-      "High-density fintech and executive SaaS dashboards exploring dark card telemetry, multi-currency ledgers, and modular widget grids.",
+      "High-density fintech and executive SaaS dashboards built to keep live telemetry, multi-currency ledgers, and metrics calm and scannable.",
     problem:
-      "Finance and operations leads needed dense real-time KPI visibility without sacrificing typographic hierarchy or scan speed.",
+      "Finance and ops teams rely on dense real-time data, yet most enterprise tools pack numbers so tightly together that spotting issues takes real effort.",
     role: "Product Designer · Data Visualisation, Table Ergonomics & Dark UI Craft.",
     outcome:
-      "Created 5 modular dashboard explorations balancing tabular precision with calm visual hierarchy.",
+      "Explored 5 modular dashboard layouts that pair number-level precision with comfortable breathing room.",
     highlights: [
-      "Applied strict `tabular-nums` alignment and semantic status badges across high-row-count ledgers.",
-      "Designed responsive bento telemetry cards with clear primary vs secondary metric contrast.",
-      "Standardised dark-mode surface elevation steps to separate filters, canvas, and drawers cleanly.",
+      "Used aligned tabular numerals and plain semantic status pills across long ledger tables.",
+      "Balanced bento KPI cards so headline metrics stand out clearly from supporting context.",
+      "Established subtle dark surface steps to separate filters, main workspace, and detail drawers cleanly.",
     ],
     image: caseAtomAtelierDashboardsImg,
     imageAlt: "Modular dark obsidian glass bento planes with subtle emerald and cobalt edge reflections",
-  },
+  },
   {
     id: "wealth-saas-landings",
     title: "Wealth & SaaS Platforms",
@@ -579,20 +579,20 @@ export const caseStudies: CaseStudy[] = [
     category: "Product Strategy",
     icon: "globe",
     summary:
-      "Full-length conversion landing pages contrasting a dark private-wealth platform with a crisp light-mode B2B SaaS product launch.",
+      "Two conversion-focused marketing sites contrasting a refined dark private-wealth experience with a crisp, approachable B2B SaaS launch.",
     problem:
-      "Complex financial and B2B software products lose prospective buyers above the fold when value propositions and product proof lack narrative pacing.",
-    role: "Web Designer · Conversion Storytelling, Visual Hierarchy & Interactive Sections.",
+      "Complex financial and software products often lose visitors right at the top of the page when the story and product proof feel disconnected.",
+    role: "Web & Product Designer · Narrative Pacing, Visual Hierarchy & Responsive Layouts.",
     outcome:
-      "Delivered two contrasting full-page web systems tailored to high-net-worth trust and SaaS trial conversion.",
+      "Designed two distinct web systems tailored to high-net-worth credibility and smooth B2B trial sign-ups.",
     highlights: [
-      "Paced hero proof, interactive product callouts, security trust markers, and pricing clarity.",
-      "Explored dark obsidian wealth aesthetics ('Command your financial universe') vs crisp editorial light SaaS.",
-      "Engineered modular section rhythm that collapses cleanly onto single-column mobile viewports.",
+      "Paced product proof, interactive feature callouts, trust markers, and transparent pricing naturally down the page.",
+      "Contrasted moody obsidian wealth styling with a bright, editorial light-mode SaaS look.",
+      "Structured modular sections that stack cleanly and stay easy to read on mobile.",
     ],
     image: caseWealthSaasLandingsImg,
     imageAlt: "Sculptural architectural contrast of matte dark obsidian stone planes meeting sunlit alabaster limestone",
-  },
+  },
   {
     id: "hozah-brand-spatial",
     title: "Hozah Brand & Spatial",
@@ -601,16 +601,16 @@ export const caseStudies: CaseStudy[] = [
     category: "Design Systems",
     icon: "car",
     summary:
-      "Complete brand and spatial identity ('Drive in. Park. Walk away.') spanning web design, ANPR car-park signage, exhibition booths, and print.",
+      "A complete brand and spatial identity ('Drive in. Park. Walk away.') spanning web design, car-park wayfinding, exhibition stands, and print.",
     problem:
-      "Drivers encountering automated ticketless parking needed immediate, high-trust visual reassurance both on physical signage and online.",
-    role: "Brand & Identity Designer · Logo Systems, Web Language & Physical Wayfinding.",
+      "Drivers pulling into automated, ticketless car parks needed instant reassurance—both on physical signs and online—that the system was simple and trustworthy.",
+    role: "Brand & Identity Designer · Logo Systems, Web Visuals & Physical Wayfinding.",
     outcome:
-      "Unified digital touchpoints, large-format exhibition spaces, and collateral under a vibrant teal-and-lime identity.",
+      "Brought digital touchpoints, outdoor signage, and exhibition spaces together under one cohesive, unmistakable teal-and-lime identity.",
     highlights: [
-      "Developed 3 logo explorations, brand guidelines, and the Hozah web visual language.",
-      "Designed high-legibility outdoor wayfinding, exhibition booth graphics, and print collateral.",
-      "Maintained unmistakable colour and typographic consistency from mobile screens to 4-metre booth walls.",
+      "Created three logo directions, brand guidelines, and the visual system for the Hozah website.",
+      "Designed high-visibility outdoor signage, exhibition booth graphics, and print materials.",
+      "Kept type and colour consistent from small mobile screens all the way up to 4-metre stand walls.",
     ],
     image: caseHozahBrandSpatialImg,
     imageAlt: "Poured-concrete urban mobility pavilion with curved wayfinding arches and indirect teal and lime lighting",
