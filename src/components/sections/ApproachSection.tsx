@@ -144,9 +144,10 @@ export default function ApproachSection() {
                 <button
                   key={step.number}
                   type="button"
+                  data-glow=""
                   onClick={() => setActiveIndex(index)}
                   aria-pressed={isActive}
-                  className={`group flex min-h-[220px] flex-col justify-between rounded-[24px] p-6 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8BFFF] lg:min-h-[240px] lg:rounded-[28px] lg:p-7 cursor-pointer ${
+                  className={`group relative flex min-h-[220px] flex-col justify-between rounded-[24px] p-6 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C8BFFF] lg:min-h-[240px] lg:rounded-[28px] lg:p-7 cursor-pointer ${
                     isActive
                       ? "bg-gradient-to-b from-[#D2C9FF] to-[#C2B6FF] text-[#10161C]"
                       : "border border-white/[0.06] bg-[#191E28] text-white hover:border-white/[0.12] hover:bg-[#1F2531] dark:border-white/[0.08] dark:bg-[#1F2636] dark:hover:border-white/15 dark:hover:bg-[#273044]"
