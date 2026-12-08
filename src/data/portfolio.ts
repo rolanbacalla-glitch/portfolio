@@ -309,23 +309,23 @@ export const caseStudies: CaseStudy[] = [
     liveLabel: "Open live project",
   },
   {
-    id: "lyssnup-player",
-    title: "LyssnUP Music Player",
-    domain: "Web & Tablet · Spotify Audio UI",
+    id: "verlune",
+    title: "Verlune",
+    domain: "Web Radio · Streaming Audio UI",
     year: "2024",
     category: "Digital Experiences",
     icon: "disc",
     summary:
-      "Album-art-forward Spotify web player built with the Spotify Web API and Web Playback SDK in obsidian dark and studio-grey themes.",
+      "Radio-first web audio app pairing live internet radio with connected streaming sources in obsidian dark and studio-grey themes.",
     problem:
-      "Desktop streaming clients often feel like cluttered spreadsheets rather than dedicated, distraction-free listening instruments.",
-    role: "Product Designer & Engineer · Audio UI, Dual-Theme System & Spotify SDK Integration.",
+      "Web radio directories and streaming clients often feel fragmented and cluttered rather than dedicated, distraction-free listening instruments.",
+    role: "Product Designer & Engineer · Radio UX, Multi-Source Streaming & Dual-Theme UI.",
     outcome:
-      "Shipped a responsive widescreen player that puts cover art, queue clarity, and tactile transport controls at the centre of the listening experience.",
+      "Shipped a responsive listening instrument centred on live radio discovery with seamless switching into streaming sources and tactile transport controls.",
     highlights: [
-      "Integrated the Spotify Web API and Web Playback SDK for real-time OAuth playback, queue control, and track telemetry.",
+      "Designed a radio-first tuning and discovery experience with unified switching across connected streaming sources.",
       "Balanced obsidian dark and warm studio-grey themes with hardware-inspired amber accents and WCAG-compliant contrast.",
-      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless transport control.",
+      "Optimised touch targets for tablet desk stands alongside desktop keyboard shortcuts for effortless station and source control.",
     ],
     image: caseLyssnupPlayerImg,
     imageAlt: "Minimalist brushed-aluminium and matte-black vinyl turntable on walnut plinth under warm amber studio lighting",

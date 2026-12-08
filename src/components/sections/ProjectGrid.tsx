@@ -203,9 +203,9 @@ export default function ProjectGrid() {
                 src={project.image}
                 alt={project.imageAlt}
                 fill
+                loading={isExtraCard ? "eager" : undefined}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.05]"
-                referrerPolicy="no-referrer"
               />
 
               {/* Signature Deep Seamless Bottom Scrim (deepens cleanly when description expands) */}
