@@ -108,3 +108,46 @@
     user-select: text;
   }
 }
+
+[data-glow] {
+  --start: 0;
+  --active: 0;
+  --spread: 40;
+  --bw: 1.5px;
+}
+
+[data-glow]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  border: var(--bw) solid transparent;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--active);
+  transition: opacity 0.3s ease;
+  background:
+    radial-gradient(circle at 30% 20%, #ff2433, transparent 55%),
+    radial-gradient(circle at 75% 80%, #ffb347, transparent 55%),
+    repeating-conic-gradient(
+      from 0deg,
+      #ff2433 0deg,
+      #ff5c8a 90deg,
+      #ffb347 180deg,
+      #ff7a1a 270deg,
+      #ff2433 360deg
+    );
+  background-origin: border-box;
+  --cone: conic-gradient(
+    from calc((var(--start) - var(--spread)) * 1deg),
+    #0000 0deg,
+    #fff,
+    #0000 calc(var(--spread) * 2deg)
+  );
+  -webkit-mask-image: var(--cone), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  -webkit-mask-clip: border-box, padding-box, border-box;
+  -webkit-mask-composite: intersect, xor, add;
+  mask-image: var(--cone), linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-clip: border-box, padding-box, border-box;
+  mask-composite: intersect, exclude, add;
+}

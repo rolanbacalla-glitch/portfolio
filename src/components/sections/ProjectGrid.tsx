@@ -33,6 +33,7 @@ import {
   type CaseStudy,
 } from "@/data/portfolio";
 import ExpandableCardDescription from "@/components/sections/ExpandableCardDescription";
+import { useProximityGlow } from "@/hooks/useProximityGlow";
 
 function ProjectIcon({ type }: { type: CaseStudy["icon"] }) {
   const cls = "h-[22px] w-[22px]";
@@ -113,6 +114,8 @@ export default function ProjectGrid() {
     };
   }, [selectedProject]);
 
+  useProximityGlow(64, visibleProjects.length);
+
   const handleToggleShowAll = () => {
     if (showAll) {
       setShowAll(false);
@@ -175,6 +178,7 @@ export default function ProjectGrid() {
           return (
             <motion.article
               key={project.id}
+              data-glow=""
               ref={
                 index === INITIAL_VISIBLE_PROJECTS - 1
                   ? (node) => {
